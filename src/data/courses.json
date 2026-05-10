@@ -1,0 +1,110 @@
+[
+  {
+    "id": "csci1101",
+    "code": "CSCI 1101",
+    "title": "Programming Fundamentals",
+    "faculty": "Computing & Data Science",
+    "semester": 1,
+    "credits": 6,
+    "description": "Introduction to programming with Python. Variables, control flow, functions, basic data structures, and intro to OOP. Lab-heavy, weekly assignments due."
+  },
+  {
+    "id": "math1201",
+    "code": "MATH 1201",
+    "title": "Discrete Mathematics",
+    "faculty": "Mathematics",
+    "semester": 1,
+    "credits": 5,
+    "description": "Logic, sets, functions, combinatorics, basic graph theory and proof techniques. Required prereq for the algorithms core."
+  },
+  {
+    "id": "math1202",
+    "code": "MATH 1202",
+    "title": "Linear Algebra",
+    "faculty": "Mathematics",
+    "semester": 2,
+    "credits": 5,
+    "description": "Vectors, matrices, linear maps, eigenvalues, decompositions. Required prereq for ML and graphics electives."
+  },
+  {
+    "id": "cyb2101",
+    "code": "CYB 2101",
+    "title": "Introduction to Cybersecurity",
+    "faculty": "Cybersecurity",
+    "semester": 3,
+    "credits": 4,
+    "description": "Threat models, basic cryptography, network security primitives, secure-coding practices. Light labs, conceptual focus."
+  },
+  {
+    "id": "csci2202",
+    "code": "CSCI 2202",
+    "title": "Data Structures and Algorithms",
+    "faculty": "Computing & Data Science",
+    "semester": 3,
+    "credits": 6,
+    "description": "Arrays, lists, trees, hash tables, graph algorithms, complexity analysis. Heavy problem-set load; the foundation for technical interviews."
+  },
+  {
+    "id": "csci2304",
+    "code": "CSCI 2304",
+    "title": "Database Systems",
+    "faculty": "Computing & Data Science",
+    "semester": 4,
+    "credits": 5,
+    "description": "Relational model, SQL, normalisation, indexing, transactions, query planning. Course project: build a small DB-backed application."
+  },
+  {
+    "id": "se2305",
+    "code": "SE 2305",
+    "title": "Web Technologies",
+    "faculty": "Software Engineering",
+    "semester": 4,
+    "credits": 5,
+    "description": "HTML, CSS, modern JavaScript, REST APIs, intro to a frontend framework. Fast pace, weekly project deliverables."
+  },
+  {
+    "id": "csci3301",
+    "code": "CSCI 3301",
+    "title": "Computer Networks",
+    "faculty": "Computing & Data Science",
+    "semester": 5,
+    "credits": 5,
+    "description": "OSI model, TCP/IP, routing, sockets and basic network programming. Wireshark labs and a small protocol-implementation assignment."
+  },
+  {
+    "id": "csci3302",
+    "code": "CSCI 3302",
+    "title": "Operating Systems",
+    "faculty": "Computing & Data Science",
+    "semester": 5,
+    "credits": 6,
+    "description": "Processes, threads, scheduling, virtual memory, file systems, concurrency primitives. Heavy lab work in C; xv6 reading is unofficially required."
+  },
+  {
+    "id": "se3203",
+    "code": "SE 3203",
+    "title": "Software Project Management",
+    "faculty": "Software Engineering",
+    "semester": 6,
+    "credits": 4,
+    "description": "Agile/Scrum cadence, estimation, risk registers, team dynamics. Group project running across the semester; mentors brought in from industry."
+  },
+  {
+    "id": "bd3201",
+    "code": "BD 3201",
+    "title": "Machine Learning Foundations",
+    "faculty": "Big Data Analytics",
+    "semester": 6,
+    "credits": 6,
+    "description": "Supervised and unsupervised learning, evaluation metrics, bias-variance, intro to neural nets. Math-heavy; take MATH 1202 and probability first."
+  },
+  {
+    "id": "csci4302",
+    "code": "CSCI 4302",
+    "title": "Cloud Computing & DevOps",
+    "faculty": "Computing & Data Science",
+    "semester": 7,
+    "credits": 5,
+    "description": "Cloud service models, containers, CI/CD, infrastructure as code. Hands-on AWS/Azure labs; final project deploys a real service."
+  }
+]

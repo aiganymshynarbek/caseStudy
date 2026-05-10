@@ -1,0 +1,39 @@
+[
+  { "id": "r1", "courseId": "csci2202", "rating": 5, "year": "Year 4", "text": "Single most useful course I took at AITU. The trees and graph problem sets are brutal but you actually learn to think — and it pays off in every interview after.", "date": "2025-12-10" },
+  { "id": "r2", "courseId": "csci2202", "rating": 4, "year": "Year 3", "text": "Solid material, fair grading. Office hours fill up fast — go early in the term, not exam week.", "date": "2026-01-04" },
+  { "id": "r3", "courseId": "csci2202", "rating": 4, "year": "Year 3", "text": "If you're rusty on recursion, the first 3 weeks will hurt. After that it clicks. The Telegram study group saved me.", "date": "2026-02-19" },
+
+  { "id": "r4", "courseId": "csci3302", "rating": 3, "year": "Year 4", "text": "Lab workload is roughly double what the syllabus claims. Worth it if you want systems jobs, painful otherwise.", "date": "2025-11-22" },
+  { "id": "r5", "courseId": "csci3302", "rating": 2, "year": "Year 4", "text": "Lectures are dense and disorganised. Learned more from xv6 source than from class.", "date": "2026-01-15" },
+  { "id": "r6", "courseId": "csci3302", "rating": 4, "year": "Year 4", "text": "Hard but the kind of hard that pays off in interviews. Don't take it the same semester as ML.", "date": "2026-03-02" },
+
+  { "id": "r7", "courseId": "bd3201", "rating": 5, "year": "Year 3", "text": "Math is heavy but the lecturer ties every formula back to a real problem. First course where I felt I understood ML, not memorised it.", "date": "2025-12-30" },
+  { "id": "r8", "courseId": "bd3201", "rating": 4, "year": "Year 3", "text": "Take linear algebra and probability first, not concurrently. I tried both and regretted it.", "date": "2026-02-08" },
+
+  { "id": "r9", "courseId": "csci2304", "rating": 5, "year": "Year 2", "text": "The DB-backed app project is the best thing I've built in this degree. Surprisingly approachable workload too.", "date": "2025-12-05" },
+  { "id": "r10", "courseId": "csci2304", "rating": 4, "year": "Year 3", "text": "Good intro, but if you already know SQL the first month feels slow.", "date": "2026-01-19" },
+
+  { "id": "r11", "courseId": "math1202", "rating": 5, "year": "Year 1", "text": "Don't skip — every CS upper elective assumes you know this cold. ML especially.", "date": "2025-11-30" },
+  { "id": "r12", "courseId": "math1202", "rating": 3, "year": "Year 2", "text": "Solid content, but the textbook proofs are denser than the lectures. Read both.", "date": "2026-02-14" },
+
+  { "id": "r13", "courseId": "csci3301", "rating": 4, "year": "Year 3", "text": "The Wireshark labs make the theory click. Take it before any course that touches HTTP/TCP — saves you weeks of confusion later.", "date": "2025-12-12" },
+  { "id": "r14", "courseId": "csci3301", "rating": 3, "year": "Year 3", "text": "Workload spikes around the protocol-implementation assignment. Form a study group early.", "date": "2026-02-25" },
+
+  { "id": "r15", "courseId": "se2305", "rating": 4, "year": "Year 2", "text": "Pace is fast but the weekly projects mean you actually learn the stack. Plan to miss sleep before milestones.", "date": "2025-11-18" },
+  { "id": "r16", "courseId": "se2305", "rating": 3, "year": "Year 2", "text": "If you've done web dev before, the first half is too easy. Second half (REST + framework) is where the value is.", "date": "2026-01-08" },
+
+  { "id": "r17", "courseId": "cyb2101", "rating": 5, "year": "Year 2", "text": "Best non-CS-core elective I took. Changed how I think about every product I've worked on since.", "date": "2025-12-20" },
+  { "id": "r18", "courseId": "cyb2101", "rating": 4, "year": "Year 3", "text": "Lecturer brings in real case studies weekly. Reading list is heavy but optional in practice.", "date": "2026-02-02" },
+
+  { "id": "r19", "courseId": "se3203", "rating": 5, "year": "Year 3", "text": "If your team shows up, this is genuinely fun and the industry mentors are gold. If your team doesn't, it'll be a long semester.", "date": "2025-12-28" },
+  { "id": "r20", "courseId": "se3203", "rating": 4, "year": "Year 3", "text": "Mentor-matching is the actual value here. Pick your team carefully — that matters more than picking your project.", "date": "2026-03-08" },
+
+  { "id": "r21", "courseId": "math1201", "rating": 3, "year": "Year 1", "text": "Required, so reviews are mixed. The instructor matters more than the content here.", "date": "2025-11-10" },
+  { "id": "r22", "courseId": "math1201", "rating": 4, "year": "Year 1", "text": "Underrated. The proof exercises taught me more about thinking clearly than anything else in first year.", "date": "2026-01-22" },
+
+  { "id": "r23", "courseId": "csci4302", "rating": 5, "year": "Year 4", "text": "Should be required for every SE student. Made me actually understand the production-side of everything I'd built.", "date": "2025-12-04" },
+  { "id": "r24", "courseId": "csci4302", "rating": 4, "year": "Year 4", "text": "AWS labs are the practical core. Don't skim the IaC weeks — that's the part you'll use professionally.", "date": "2026-02-12" },
+
+  { "id": "r25", "courseId": "csci1101", "rating": 4, "year": "Year 1", "text": "Useful even if you've coded before — the structure forces you to write cleaner Python than you would otherwise.", "date": "2025-12-15" },
+  { "id": "r26", "courseId": "csci1101", "rating": 5, "year": "Year 2", "text": "First-year me underestimated this course. The fundamentals it drilled in are why upper years made sense.", "date": "2026-01-29" }
+]

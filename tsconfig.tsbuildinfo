@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/coursecard.tsx","./src/components/filters.tsx","./src/components/myplanpanel.tsx","./src/components/reviewform.tsx","./src/components/reviewitem.tsx","./src/pages/coursedetailpage.tsx","./src/pages/courselistpage.tsx","./src/state/plancontext.tsx"],"version":"5.9.3"}
